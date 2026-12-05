@@ -10,7 +10,7 @@ Editors, repository managers, backup tools, and setup scripts each choose their 
 
 ## Directory layout
 
-Version 1 defines three directories under `~/Workspace` and one binary directory outside it:
+Version 1.1.0 defines three directories under `~/Workspace` and one binary directory outside it:
 
 ```text
 ~/Workspace/
@@ -38,7 +38,7 @@ The rules keep the layout predictable across machines:
 - `Repos` keeps the `host/owner/repository` layout, so a repository manager maps remote URLs to paths without a database.
 - `~/.local/bin` appears once on PATH. Do not add workspace subdirectories to PATH.
 - Setup creates missing directories. It never deletes a non-empty directory.
-- Removal is explicit. A migration moves or reports; it does not guess.
+- Removal is explicit. Setup moves or reports; it does not guess.
 
 ## What conformance means
 
