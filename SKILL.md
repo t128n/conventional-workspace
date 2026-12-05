@@ -1,6 +1,6 @@
 ---
 name: conventional-workspace
-description: Places files under the conventional workspace layout: repositories in Repos, durable material in Resources, disposable work in Scratch, and executables in ~/.local/bin. Use when deciding where a repository, resource, or temporary artifact belongs, setting up a machine, or checking workspace conformance.
+description: "Places files under the conventional workspace layout: repositories in Repos, durable material in Resources, disposable work in Scratch, and executables in ~/.local/bin. Use when deciding where a repository, resource, or temporary artifact belongs, setting up a machine, or checking workspace conformance."
 ---
 
 # Conventional workspace
